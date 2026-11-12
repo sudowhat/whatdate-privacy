@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — WhatDate</title>
-<meta name="whatdate-policy-sha256" content="2c8f565f4a3c9a38143d39c4dca97be24f7f7495df965092c2d2e9b4dceaa2d5">
+<meta name="whatdate-policy-sha256" content="43eda78dc73661105608cf4144c0c2181960941e5faf520f85416ad0c2176f7e">
 <meta name="description" content="WhatDate's privacy policy: no account, no tracking, encrypted local storage, and optional end-to-end encrypted friends relay.">
 <style>
   :root {
@@ -68,7 +68,7 @@
 <header>
   <h1>Privacy Policy — WhatDate</h1>
 </header>
-<p><strong>Last updated:</strong> 31 October 2026</p>
+<p><strong>Last updated:</strong> 12 November 2026</p>
 <p><strong>Applies to:</strong> WhatDate for Android, version 0.56.0 and later, and WhatDate for iPhone (differences in "On iPhone" below)</p>
 <div class="lede">
 <h2>The short version</h2>
@@ -125,7 +125,7 @@
 <h3>4. Link previews</h3>
 <p class="fact"><b>What leaves:</b> the web address (URL) you saved, sent to that website.</p>
 <p class="fact"><b>Where it goes:</b> directly to the website itself — for example, if you save a link to a news article, WhatDate asks that news site for the page title and picture.</p>
-<p class="fact"><b>When:</b> only if you are using the online version of the app <strong>and</strong> "Offline only" is off. It starts on, so link previews stay off unless you choose "Online - over the internet" when WhatDate first asks how you will share, or turn Offline only off later.</p>
+<p class="fact"><b>When:</b> only if you are using the online version of the app <strong>and</strong> "Offline only" is off. It is off if you chose "Online - over the internet" (the recommended choice) when WhatDate first asked how you will share, or turned Offline only off later. With Offline only on, link previews stay off.</p>
 <p>When this happens, that website can see your phone's IP address, the same as if you had opened the link in your browser. WhatDate sends no cookies, no account, and no identifier with the request — only the address and a label saying the request came from WhatDate. Nothing about the fetch comes back to us.</p>
 <h3>5. Voice input</h3>
 <p class="fact"><b>What leaves:</b> what you say, while you are using the microphone button.</p>
@@ -138,6 +138,12 @@
 <p class="fact"><b>When:</b> when you make a backup yourself, and — only if you turn on automatic backup in Settings → Backup — automatically after you make changes (at most every 10 minutes while you use WhatDate) and when you leave the app.</p>
 <p>The file is encrypted with a password you choose, using strong encryption (AES-256-GCM). <strong>We cannot recover that password, and neither can anyone else.</strong> If you lose it, that backup cannot be opened, by you or by us. For automatic backups, your phone keeps the password in its own secure storage so it can write them; the password never leaves your phone and is never put inside a backup.</p>
 <p>If you choose a cloud drive's folder, that cloud provider's privacy policy then applies to the file — though the contents stay encrypted with your password.</p>
+<h3>7. Calendar packs</h3>
+<p class="fact"><b>What leaves:</b> when you add a pack from whatdate.app, nothing leaves WhatDate: you open the pack in your browser, the browser downloads the file and hands it to WhatDate. So packs arrive even with Offline only on. <strong>Check updates</strong> in Packs asks whatdate.app for the current file of a pack you already have; the request carries the pack's address only, with no cookies, identifiers or WhatDates.</p>
+<p class="fact"><b>Where it goes:</b> whatdate.app. As with any website, it sees your IP address.</p>
+<p class="fact"><b>When:</b> only when you tap <strong>Check updates</strong>. With Offline only on, that tap connects once, for that check alone.</p>
+<h3>8. Feedback you send</h3>
+<p><strong>Feedback you send.</strong> Settings &gt; Send feedback or feature request sends what you type only when you tap Send. It goes over HTTPS to whatdate.app, which emails it to <a href="mailto:contact@whatdate.app">contact@whatdate.app</a> and does not keep it. It carries the category, subject and message, and, only if you tick the box, your phone model, Android version and WhatDate version. It carries no WhatDates, no Friends identity or handle, and no reply address: we can answer only if you write one in your message. As with any connection, the server sees your IP address; it is used only to limit abuse and is not kept with the message. With Offline only on, Send connects once for that message alone. The Offline version of WhatDate cannot connect, so it opens your email app instead.</p>
 <h3>That's everything.</h3>
 <p>The safety-report flow described below is a separate, explicit exception: it sends only the report package you review and choose to submit. Operating systems, networks, websites you contact, and third-party apps you deliberately hand data to may process their own connection metadata under their own policies.</p>
 <h2>The relay server — what it knows and what it doesn't</h2>
@@ -210,7 +216,7 @@
 <p>There are two builds of this app:</p>
 <ul>
   <li><strong>The offline version</strong> has <strong>no internet permission at all</strong>. Android itself will not let WhatDate open a network connection, whatever the app tries to do. Link previews and Online Friends do not exist in it. Friends you add in person share phone-to-phone over Bluetooth/Wi-Fi.</li>
-  <li><strong>The online version</strong> has internet permission, used for link previews and Online Friends. The first time you open it, WhatDate asks how you will share: <strong>Offline only - use nearby</strong> (selected unless you change it) keeps "Offline only" on; <strong>Online - over the internet</strong> turns it off. You can change this at any time in Settings → Offline only. With Offline only on, WhatDate's online activity is paused. The one exception is a handle <strong>Claim</strong> or <strong>Check</strong> you tap yourself (described above): it connects once, for that action only. Direct friendships still work phone-to-phone; online friends you already have are kept and their relay requests/updates remain paused until you enable online activity.</li>
+  <li><strong>The online version</strong> has internet permission, used for link previews and Online Friends. The first time you open it, WhatDate asks how you will share: <strong>Online - over the internet</strong> (recommended, and selected unless you change it) turns "Offline only" off; <strong>Offline only - use nearby</strong> keeps it on. An install that has not answered keeps Offline only on. You can change this at any time in Settings → Offline only. With Offline only on, WhatDate's online activity is paused. The exceptions are actions you tap yourself, each connecting once for that action only: a handle <strong>Claim</strong> or <strong>Check</strong>, <strong>Check updates</strong> in Packs, and <strong>Send</strong> in Send feedback (all described above). Calendar packs you open on whatdate.app reach WhatDate through your browser, so they arrive with Offline only on too. Direct friendships still work phone-to-phone; online friends you already have are kept and their relay requests/updates remain paused until you enable online activity.</li>
 </ul>
 <h2>On iPhone</h2>
 <p>The iPhone app follows this policy, with these differences:</p>
@@ -243,6 +249,7 @@
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the "Last updated" date at the top will change with it. If we ever change what leaves your phone, whether your WhatDates or Friends connection data, we will say so plainly here rather than burying it.</p>
 <p class="fact"><b>30 October 2026:</b> photos attached to a Friends or Public WhatDate now go with it when you share it, so it can arrive as an invitation. They are sent as a smaller copy with location data removed; photos on a Private WhatDate, files and locations still never leave your phone. The copy inside the app (Settings → Privacy Policy) and the public copy are made from the same text, and a release is not built while they differ.</p>
+<p class="fact"><b>12 November 2026:</b> when WhatDate first asks how you will share, <strong>Online - over the internet</strong> is now the recommended, pre-selected choice (an install that already answered keeps its answer). Feedback you send from Settings now goes to whatdate.app, which emails it to us (section 8), and calendar packs are described (section 7).</p>
 <p class="fact"><b>31 October 2026:</b> an online invite link can now be shared as a short link. To make that possible, the relay keeps the link's public part (opaque IDs, your signed public key bundle and the expiry, which anyone you send the link to could already see) under a short code until the invite is used or expires, at most 24 hours. The secret in the link is not sent to the relay. Opening a short link makes one request to the relay, only while Offline only is off.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: <strong><a href="mailto:contact@whatdate.app">contact@whatdate.app</a></strong></p>
