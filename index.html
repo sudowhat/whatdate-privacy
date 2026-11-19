@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — WhatDate</title>
-<meta name="whatdate-policy-sha256" content="43eda78dc73661105608cf4144c0c2181960941e5faf520f85416ad0c2176f7e">
+<meta name="whatdate-policy-sha256" content="d70aaf788e0d01bdb9a76dbd0d1bd3ec676d0a3f1db85d95ff0b4784b8ae8411">
 <meta name="description" content="WhatDate's privacy policy: no account, no tracking, encrypted local storage, and optional end-to-end encrypted friends relay.">
 <style>
   :root {
@@ -68,7 +68,7 @@
 <header>
   <h1>Privacy Policy — WhatDate</h1>
 </header>
-<p><strong>Last updated:</strong> 12 November 2026</p>
+<p><strong>Last updated:</strong> 19 November 2026</p>
 <p><strong>Applies to:</strong> WhatDate for Android, version 0.56.0 and later, and WhatDate for iPhone (differences in "On iPhone" below)</p>
 <div class="lede">
 <h2>The short version</h2>
@@ -139,9 +139,9 @@
 <p>The file is encrypted with a password you choose, using strong encryption (AES-256-GCM). <strong>We cannot recover that password, and neither can anyone else.</strong> If you lose it, that backup cannot be opened, by you or by us. For automatic backups, your phone keeps the password in its own secure storage so it can write them; the password never leaves your phone and is never put inside a backup.</p>
 <p>If you choose a cloud drive's folder, that cloud provider's privacy policy then applies to the file — though the contents stay encrypted with your password.</p>
 <h3>7. Calendar packs</h3>
-<p class="fact"><b>What leaves:</b> when you add a pack from whatdate.app, nothing leaves WhatDate: you open the pack in your browser, the browser downloads the file and hands it to WhatDate. So packs arrive even with Offline only on. <strong>Check updates</strong> in Packs asks whatdate.app for the current file of a pack you already have; the request carries the pack's address only, with no cookies, identifiers or WhatDates.</p>
+<p class="fact"><b>What leaves:</b> when you add a pack from whatdate.app, the online version of WhatDate asks whatdate.app for that pack's file itself, the same way <strong>Check updates</strong> does: the request carries the pack's address only, with no cookies, identifiers or WhatDates. The Offline version cannot connect: there, your browser downloads the file and hands it to WhatDate, and nothing leaves WhatDate. <strong>Check updates</strong> in Packs asks whatdate.app for its public list of packs and for the current file of a pack you already have, the same way. When a pack you have is running out of dates and whatdate.app has no newer edition yet, <strong>Request 3-month update</strong> in Packs tells whatdate.app which pack it is, which edition you have and the last day it covers, so whatdate.app can make the next 3 months; WhatDate then asks how that is going until it is ready. Nothing else is sent.</p>
 <p class="fact"><b>Where it goes:</b> whatdate.app. As with any website, it sees your IP address.</p>
-<p class="fact"><b>When:</b> only when you tap <strong>Check updates</strong>. With Offline only on, that tap connects once, for that check alone.</p>
+<p class="fact"><b>When:</b> only when you tap a pack's button on whatdate.app, <strong>Check updates</strong> or <strong>Request 3-month update</strong>. With Offline only on, each of these taps connects once, for those packs alone.</p>
 <h3>8. Feedback you send</h3>
 <p><strong>Feedback you send.</strong> Settings &gt; Send feedback or feature request sends what you type only when you tap Send. It goes over HTTPS to whatdate.app, which emails it to <a href="mailto:contact@whatdate.app">contact@whatdate.app</a> and does not keep it. It carries the category, subject and message, and, only if you tick the box, your phone model, Android version and WhatDate version. It carries no WhatDates, no Friends identity or handle, and no reply address: we can answer only if you write one in your message. As with any connection, the server sees your IP address; it is used only to limit abuse and is not kept with the message. With Offline only on, Send connects once for that message alone. The Offline version of WhatDate cannot connect, so it opens your email app instead.</p>
 <h3>That's everything.</h3>
@@ -250,6 +250,7 @@
 <p>If this policy changes, the "Last updated" date at the top will change with it. If we ever change what leaves your phone, whether your WhatDates or Friends connection data, we will say so plainly here rather than burying it.</p>
 <p class="fact"><b>30 October 2026:</b> photos attached to a Friends or Public WhatDate now go with it when you share it, so it can arrive as an invitation. They are sent as a smaller copy with location data removed; photos on a Private WhatDate, files and locations still never leave your phone. The copy inside the app (Settings → Privacy Policy) and the public copy are made from the same text, and a release is not built while they differ.</p>
 <p class="fact"><b>12 November 2026:</b> when WhatDate first asks how you will share, <strong>Online - over the internet</strong> is now the recommended, pre-selected choice (an install that already answered keeps its answer). Feedback you send from Settings now goes to whatdate.app, which emails it to us (section 8), and calendar packs are described (section 7).</p>
+<p class="fact"><b>19 November 2026:</b> when you add a calendar pack from whatdate.app, the online version of WhatDate now downloads the pack from whatdate.app itself, as <strong>Check updates</strong> already did, instead of your browser handing it a downloaded file (section 7). The request carries the pack's address only. The Offline version is unchanged. <strong>Request 3-month update</strong> in Packs, for a pack running out of dates, tells whatdate.app the pack, your edition and its last day, so it can make the next 3 months (section 7).</p>
 <p class="fact"><b>31 October 2026:</b> an online invite link can now be shared as a short link. To make that possible, the relay keeps the link's public part (opaque IDs, your signed public key bundle and the expiry, which anyone you send the link to could already see) under a short code until the invite is used or expires, at most 24 hours. The secret in the link is not sent to the relay. Opening a short link makes one request to the relay, only while Offline only is off.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: <strong><a href="mailto:contact@whatdate.app">contact@whatdate.app</a></strong></p>
