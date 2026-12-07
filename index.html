@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — WhatDate</title>
-<meta name="whatdate-policy-sha256" content="109ab8fb3840b5d7d68bf37b45f9575f4f38b5a11d870a5db213426d939e3b30">
+<meta name="whatdate-policy-sha256" content="df0cad23da0a95c70d14ddd90c1423b5da818356f9340e329f4d2cd209cf64b2">
 <meta name="description" content="WhatDate's privacy policy: no account, no tracking, encrypted local storage, and optional end-to-end encrypted friends relay.">
 <style>
   :root {
@@ -68,7 +68,7 @@
 <header>
   <h1>Privacy Policy — WhatDate</h1>
 </header>
-<p><strong>Last updated:</strong> 29 November 2026</p>
+<p><strong>Last updated:</strong> 4 December 2026</p>
 <p><strong>Applies to:</strong> WhatDate for Android, version 0.56.0 and later, and WhatDate for iPhone (differences in "On iPhone" below)</p>
 <div class="lede">
 <h2>The short version</h2>
@@ -97,10 +97,20 @@
   <li>your reminder settings, sounds, and preferences</li>
   <li>your profile — the name, photo, and optional birthday you set (and your phone's brand until you set a name)</li>
   <li>your friends list and the nicknames you give them</li>
+  <li>on Android, your Message rules and what they did (see "Message rules" below)</li>
 </ul>
 <p>This is kept in a database on your phone that is <strong>encrypted</strong>, with the key held in your phone's own secure hardware storage. If you turn on Biometric app lock, it also needs your fingerprint or face to open.</p>
 <p>We have also switched off Android's automatic cloud backup for WhatDate. Your phone will <strong>not</strong> quietly copy your WhatDate data to Google Drive. The only backups are the ones you set up yourself (see below).</p>
 <p>When you configure an action reminder to open an app at a scheduled time, WhatDate queries your installed applications locally to let you choose the target app. This list is queried on demand, is never saved in any database, and is never transmitted off your phone.</p>
+<h2>Message rules (Android)</h2>
+<p>Message rules are off until you make a rule (Settings → Message rules) and then allow WhatDate's <strong>notification access</strong> in Android's settings. Android shows its own warning there, because that access lets an app see the notifications on your phone. This is what WhatDate does with it:</p>
+<ul>
+  <li><strong>What it reads:</strong> only new notifications from your phone's SMS app and from WhatsApp or WhatsApp Business, and only from an app one of your rules is on for. Notifications from every other app are passed over as they arrive and nothing of them is kept. WhatDate does not open your chats or your contacts, and does not reply to, dismiss or delete anything.</li>
+  <li><strong>What it does with a message:</strong> on your phone, it checks the message's sender and text against your rules. A one-time code is skipped and nothing of it is kept. When a rule matches, it makes a <strong>Private</strong> WhatDate, or first asks you, as you chose for that rule. The WhatDate's title is made from the message; its text goes into the WhatDate's note only if the rule keeps it.</li>
+  <li><strong>What is kept:</strong> your rules, which are in your own password-encrypted backups (section 6); the WhatDates they make, like any other; questions waiting for your answer, until you answer them or their day passes; <strong>Activity</strong>, the last 30 days of what your rules did (the sender, the rule, the WhatDate's title and date, and the outcome, never the message itself); for each WhatDate a rule made, which rule and sender it came from; and short fingerprints (not the messages) of the messages read, for 14 days, and of the reminders made, for 90 days, so that one message or reminder never makes two WhatDates. Activity, the questions, the fingerprints and where each WhatDate came from are kept encrypted on your phone and are not in backups.</li>
+  <li><strong>What leaves:</strong> nothing. Message rules never send a message, its sender or anything about them anywhere, and they work the same in the offline version. A WhatDate a rule made is Private; it leaves only as any WhatDate can (sections 1 and 2), if you change it to Friends or Public and share it.</li>
+</ul>
+<p>You can turn Message rules off or delete a rule in Settings → Message rules (keeping what it made, or moving it to Recently deleted), and turn off WhatDate's notification access in Android's settings at any time.</p>
 <h2>What leaves your phone, and when</h2>
 <p>This is the complete list of intended data flows. Reminder content is never uploaded merely because the app is installed. Some Online Friends network operations run in the background after you have enabled Internet access and initiated a friendship/share so delivery, acknowledgements, expiry, and reconciliation can complete.</p>
 <p><strong>Claiming or checking a handle while Offline only is on (online Android edition).</strong> When you tap <strong>Claim @name</strong>, <strong>Check current handle</strong> or <strong>Check claim status</strong> in the handle sheet, WhatDate may register this installation if necessary, claim the selected public handle, or check the installation's current handle. These requests carry Friends connection data only: the chosen handle, installation identifier, public agreement keys and the authentication the relay needs. The server also receives ordinary connection metadata such as the IP address. No WhatDates, profile or private keys are sent. The permission lasts only for that foreground action, up to 30 seconds, and ends on dismissal, leaving the app, or a setting change. Offline only remains on; queued sharing, incoming requests and background online activity stay paused. Opening the sheet, typing a name or receiving an invite grants no connection permission. A claim whose response is lost needs an explicit later check/retry; it is not sent automatically.</p>
@@ -196,6 +206,7 @@
 <thead><tr><th>Permission</th><th>Why WhatDate asks</th></tr></thead>
 <tbody>
 <tr><td>Notifications</td><td>To show your reminders when they are due.</td></tr>
+<tr><td>Notification access</td><td>Only if you make a Message rule and allow it yourself in Android's settings: to read new notifications from your SMS app and WhatsApp, on your phone, for your rules. Nothing is sent anywhere. See "Message rules".</td></tr>
 <tr><td>Alarms &amp; reminders</td><td>To go off at the exact time you set, even when the phone is idle.</td></tr>
 <tr><td>Full-screen alarms</td><td>To display urgent or private alarms over the lock screen like an incoming phone call.</td></tr>
 <tr><td>Start at boot</td><td>To put your reminders back in place after you restart your phone.</td></tr>
@@ -222,6 +233,7 @@
 <p>The iPhone app follows this policy, with these differences:</p>
 <ul>
   <li><strong>Offline only starts on.</strong> The iPhone does not ask how you will share: Offline only stays on until you turn it off in Settings → Offline only, or restore a backup made with it off.</li>
+  <li><strong>No Message rules.</strong> An iPhone app cannot read other apps' notifications.</li>
   <li><strong>No nearby radio sharing.</strong> You add friends with a QR code or an invite link, in person or online. You can also share WhatDates as signed files through the apps you choose.</li>
   <li><strong>Online Friends on iPhone.</strong> With Offline only off, the iPhone can create and accept online invites, claim or check a handle, end an online friendship, share a WhatDate with the online friends you choose (as a link that follows your changes, or as a copy), and receive what they share with you. It connects when WhatDate opens, every 30 seconds while it stays on screen, and when iOS gives it background time. Everything is encrypted end to end on your iPhone before it leaves; the relay never sees the content (see "The relay server"). After applying a delivery, your iPhone sends back a sealed acknowledgement that only the sender's phone can read. With Offline only on, none of this connects.</li>
   <li><strong>What an online share from the iPhone carries:</strong> the WhatDate you chose (never a Private one), a list's lines, the reminders you set as your friend's first ones, the list of its photos (how many, their sizes and fingerprints, never the photos themselves; send it as a file to include them), and your profile for friends: the name and the optional birthday you set in Your profile, or the word "iPhone" until you set a name. Your iPhone also sends that profile to each online friend once each time it changes. It does not send your profile photo; that stays on your iPhone.</li>
@@ -259,6 +271,7 @@
 <p class="fact"><b>19 November 2026:</b> when you add a calendar pack from whatdate.app, the online version of WhatDate now downloads the pack from whatdate.app itself, as <strong>Update pack</strong> (formerly <strong>Check updates</strong>) already did, instead of your browser handing it a downloaded file (section 7). The request carries the pack's address only. The Offline version is unchanged. When a pack runs out of dates before its next edition is published, <strong>Update pack</strong> gets the next 3 months from whatdate.app's public list, the same way (section 7).</p>
 <p class="fact"><b>31 October 2026:</b> an online invite link can now be shared as a short link. To make that possible, the relay keeps the link's public part (opaque IDs, your signed public key bundle and the expiry, which anyone you send the link to could already see) under a short code until the invite is used or expires, at most 24 hours. The secret in the link is not sent to the relay. Opening a short link makes one request to the relay, only while Offline only is off.</p>
 <p class="fact"><b>28 November 2026:</b> the iPhone app now shares WhatDates with the friends you added online, as well as receiving what they share, through the relay, encrypted end to end, while Offline only is off. Its online shares carry the list of a WhatDate's photos (never the photos) and your name and optional birthday for friends, as Android's do; your profile photo stays on the iPhone. A friend's photo and shared birthday are now kept on the iPhone too, and safety reports can be sent from it (see "Reports and blocking"). The iPhone's automatic backup keeps one password-encrypted file in a folder you choose, and Siri and Shortcuts can add a WhatDate. See "On iPhone".</p>
+<p class="fact"><b>4 December 2026:</b> Message rules on Android: rules you make can turn an SMS or WhatsApp message into a Private WhatDate. They are off until you make a rule and allow WhatDate's notification access, and they read on your phone only; nothing new leaves your phone (see "Message rules").</p>
 <p class="fact"><b>29 November 2026:</b> this policy now says exactly when WhatDate asks how you will share. On Android it asks the first time you open Friends or share a WhatDate, not when the app first opens; <strong>Online - over the internet</strong> is still the recommended, pre-selected choice. The iPhone does not ask: Offline only stays on until you turn it off. Nothing about what leaves your phone changed.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: <strong><a href="mailto:contact@whatdate.app">contact@whatdate.app</a></strong></p>
