@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — WhatDate</title>
-<meta name="whatdate-policy-sha256" content="df0cad23da0a95c70d14ddd90c1423b5da818356f9340e329f4d2cd209cf64b2">
+<meta name="whatdate-policy-sha256" content="492d7577979d75547f62ef0ff08490d4d9c36f64e8790622aa4d75dfdd9be3ec">
 <meta name="description" content="WhatDate's privacy policy: no account, no tracking, encrypted local storage, and optional end-to-end encrypted friends relay.">
 <style>
   :root {
@@ -68,7 +68,7 @@
 <header>
   <h1>Privacy Policy — WhatDate</h1>
 </header>
-<p><strong>Last updated:</strong> 4 December 2026</p>
+<p><strong>Last updated:</strong> 8 December 2026</p>
 <p><strong>Applies to:</strong> WhatDate for Android, version 0.56.0 and later, and WhatDate for iPhone (differences in "On iPhone" below)</p>
 <div class="lede">
 <h2>The short version</h2>
@@ -262,7 +262,8 @@
 <p>WhatDate includes standard software libraries for things like QR codes (ZXing), encryption (Google Tink), the encrypted database (SQLCipher), and Android's own Jetpack libraries for the camera, storage, and background work. These run entirely on your phone. None of them collect data about you or send anything to their makers.</p>
 <p>Nearby sharing, optional Google Play ratings, and update-availability checks rely on software outside WhatDate. For nearby sharing, Google Play services, part of Android on most phones, carries out Nearby Connections. Google says it collects usage statistics for Nearby Connections — connection speed and reliability, together with your device model, country, Android build, and the name of the app using it — to improve the service, and that you can control this in your phone's Settings → Google → Usage &amp; diagnostics. Google describes these as performance details, not the content you send. This applies to both versions of WhatDate, because Google Play services is a separate part of your phone with its own internet access, governed by Google's privacy policy.</p>
 <p><strong>Ratings (Online version installed from Google Play).</strong> Now and then WhatDate may ask Google Play to show its rating sheet. Google Play draws it, and any rating or review you give goes to Google under Google's privacy policy. WhatDate receives nothing back, not even whether the sheet appeared. The Offline version does not include this.</p>
-<p><strong>Update checks (Online version installed from Google Play).</strong> At most once a day while you are using Home, WhatDate may ask Google Play whether a newer version of WhatDate is available. Google Play receives the ordinary app/package and device information needed to answer that request under Google's privacy policy. WhatDate does not send your reminders, profile, friends, or other WhatDate content. If an update exists, WhatDate shows an Update app now / Later prompt; choosing Update app now opens the WhatDate listing in Google Play. The Offline version does not include this check.</p>
+<p><strong>Update checks (Online version installed from Google Play).</strong> At most once a day while you are using Home, WhatDate may ask Google Play whether a newer version of WhatDate is available. Google Play receives the ordinary app/package and device information needed to answer that request under Google's privacy policy. WhatDate does not send your reminders, profile, friends, or other WhatDate content. If an update exists, WhatDate shows a dismissible update notice. Choosing it starts Google Play's optional in-app update or opens the listing if that flow is unavailable. The Offline version does not include this check. A download already requested by you may be checked again to offer installation when ready.</p>
+<p><strong>Update checks (iOS).</strong> When Offline only is OFF, at most once a day per installed version and storefront while WhatDate is in the foreground, WhatDate may ask Apple's public App Store lookup service whether a newer compatible version is available. The request carries only the app's bundle identifier and your App Store storefront country, plus the ordinary network information received by Apple. It carries no WhatDates, profile, friends, or other WhatDate content. Choosing the optional update notice opens the WhatDate listing in Apple's App Store. Offline only blocks this request.</p>
 <p>WhatDate contains <strong>no</strong> analytics, <strong>no</strong> crash reporting, and <strong>no</strong> tracking libraries of any kind.</p>
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the "Last updated" date at the top will change with it. If we ever change what leaves your phone, whether your WhatDates or Friends connection data, we will say so plainly here rather than burying it.</p>
@@ -273,6 +274,7 @@
 <p class="fact"><b>28 November 2026:</b> the iPhone app now shares WhatDates with the friends you added online, as well as receiving what they share, through the relay, encrypted end to end, while Offline only is off. Its online shares carry the list of a WhatDate's photos (never the photos) and your name and optional birthday for friends, as Android's do; your profile photo stays on the iPhone. A friend's photo and shared birthday are now kept on the iPhone too, and safety reports can be sent from it (see "Reports and blocking"). The iPhone's automatic backup keeps one password-encrypted file in a folder you choose, and Siri and Shortcuts can add a WhatDate. See "On iPhone".</p>
 <p class="fact"><b>4 December 2026:</b> Message rules on Android: rules you make can turn an SMS or WhatsApp message into a Private WhatDate. They are off until you make a rule and allow WhatDate's notification access, and they read on your phone only; nothing new leaves your phone (see "Message rules").</p>
 <p class="fact"><b>29 November 2026:</b> this policy now says exactly when WhatDate asks how you will share. On Android it asks the first time you open Friends or share a WhatDate, not when the app first opens; <strong>Online - over the internet</strong> is still the recommended, pre-selected choice. The iPhone does not ask: Offline only stays on until you turn it off. Nothing about what leaves your phone changed.</p>
+<p class="fact"><b>8 December 2026:</b> when a newer version of WhatDate is available, Home now shows a small notice you can dismiss, instead of a dialog. On Android, choosing it lets Google Play download the update while you keep using WhatDate, then asks before WhatDate restarts. On iPhone, with Offline only off, WhatDate may ask Apple's App Store at most once a day whether a newer version exists; the request carries only WhatDate's app identifier and your App Store country (see "Update checks").</p>
 <h2>Contact</h2>
 <p>Questions about this policy: <strong><a href="mailto:contact@whatdate.app">contact@whatdate.app</a></strong></p>
 <footer>
