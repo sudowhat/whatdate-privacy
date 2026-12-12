@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — WhatDate</title>
-<meta name="whatdate-policy-sha256" content="b03c0b3fdb7bc3c72c311fe64396c144097d9a14316f79538b0a75d997b8584a">
+<meta name="whatdate-policy-sha256" content="3492a34128d111c4dd8d81c70fa6b793381617f147ac20d74755158a96fda008">
 <meta name="description" content="WhatDate's privacy policy: no account, no tracking, encrypted local storage, and optional end-to-end encrypted friends relay.">
 <style>
   :root {
@@ -68,7 +68,7 @@
 <header>
   <h1>Privacy Policy — WhatDate</h1>
 </header>
-<p><strong>Last updated:</strong> 9 December 2026</p>
+<p><strong>Last updated:</strong> 12 December 2026</p>
 <p><strong>Applies to:</strong> WhatDate for Android, version 0.56.0 and later, and WhatDate for iPhone (differences in "On iPhone" below)</p>
 <div class="lede">
 <h2>The short version</h2>
@@ -105,7 +105,7 @@
 <h2>Message rules (Android)</h2>
 <p>Message rules are off until you make a rule (<strong>Rules</strong> on Home's bottom bar, or Settings → Message rules) and then allow WhatDate's <strong>notification access</strong> in Android's settings. Android shows its own warning there, because that access lets an app see the notifications on your phone. This is what WhatDate does with it:</p>
 <ul>
-  <li><strong>What it reads:</strong> only new notifications from your phone's SMS app and from WhatsApp or WhatsApp Business, and only from an app one of your rules is on for. Notifications from every other app are passed over as they arrive and nothing of them is kept. WhatDate does not open your chats or your contacts, and does not reply to, dismiss or delete anything.</li>
+  <li><strong>What it reads:</strong> only new notifications from your phone's SMS app and from WhatsApp or WhatsApp Business, and only from an app one of your rules is on for. Notifications from every other app are passed over as they arrive and nothing of them is kept. WhatDate does not open your chats, and does not reply to, dismiss or delete anything. <strong>Contacts:</strong> only if a rule's From is a phone number, WhatDate asks for your contacts, because WhatsApp and most messages apps show a saved contact by name, not number. Then, for a message from an app that rule is on for, it looks up the numbers saved for the name the notification shows, on your phone, to check them against the rule. It reads nothing else from your contacts, and keeps or sends nothing it read. Saying No only means a number in From finds senders the notification shows by number.</li>
   <li><strong>What it does with a message:</strong> on your phone, it checks the message's sender and text against your rules. A one-time code is skipped and nothing of it is kept. When a rule matches, it makes a <strong>Private</strong> WhatDate, or first asks you, as you chose for that rule. The WhatDate's title is made from the message; its text goes into the WhatDate's note only if the rule keeps it.</li>
   <li><strong>What is kept:</strong> your rules, which are in your own password-encrypted backups (section 6); the WhatDates they make, like any other; questions waiting for your answer, until you answer them or their day passes; <strong>Activity</strong>, the last 30 days of what your rules did (the sender, the rule, the WhatDate's title and date, and the outcome, never the message itself); for each WhatDate a rule made, which rule and sender it came from; and short fingerprints (not the messages) of the messages read, for 14 days, and of the reminders made, for 90 days, so that one message or reminder never makes two WhatDates. Activity, the questions, the fingerprints and where each WhatDate came from are kept encrypted on your phone and are not in backups.</li>
   <li><strong>What leaves:</strong> nothing. Message rules never send a message, its sender or anything about them anywhere, and they work the same in the offline version. A WhatDate a rule made is Private; it leaves only as any WhatDate can (sections 1 and 2), if you change it to Friends or Public and share it.</li>
@@ -216,6 +216,7 @@
 <tr><td>Bluetooth &amp; nearby Wi-Fi</td><td>To hand WhatDates to a friend's phone directly when you are together.</td></tr>
 <tr><td>Network &amp; Wi-Fi state</td><td>Nearby sharing needs to see and switch Wi-Fi connections to reach a friend's phone directly. The online version also checks for a connection before sending a waiting delivery.</td></tr>
 <tr><td>Location</td><td><strong>Only because Android requires it to scan for nearby devices over Bluetooth.</strong> WhatDate does not read, use, or store where you are for this. You can separately attach a location to a reminder yourself — that stays on your phone.</td></tr>
+<tr><td>Contacts</td><td>Only if you allow it. <strong>Add a friend</strong> lists your contacts so you can invite someone with one tap, and a Message rule with a number in From uses them to find a sender shown by name. They are read on your phone while you use those features; WhatDate does not keep them or send them anywhere, and the server never sees them. When you tap Invite, WhatsApp or your messages app opens on that person's chat with the invite typed, and you send it yourself.</td></tr>
 <tr><td>Camera</td><td>To scan a friend's QR code, and to take a profile photo, if you choose to. The code is read on your phone.</td></tr>
 <tr><td>Microphone</td><td>Only while you are using the voice button.</td></tr>
 <tr><td>Music &amp; audio (older phones: storage)</td><td>Only when you pick a reminder sound yourself. Photos you attach are chosen through Android's photo picker, which gives WhatDate only the photo you pick.</td></tr>
