@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — WhatDate</title>
-<meta name="whatdate-policy-sha256" content="a229faf32ac153278154ffda2a6f2206fa822f8902992eda087e440298a11f70">
+<meta name="whatdate-policy-sha256" content="7162a789932c56686b5aebbcb295e56f6fdef1edd848b6951df818456ba86507">
 <meta name="description" content="What WhatDate keeps on your phone, what you can share and how to delete your data. Read the common policy and the details for Android and iPhone.">
 <style>
   :root {
@@ -93,7 +93,7 @@
 <header>
   <h1>Privacy Policy — WhatDate</h1>
 </header>
-<p class="meta"><strong>Last updated:</strong> 23 December 2026</p>
+<p class="meta"><strong>Last updated:</strong> 29 December 2026</p>
 <p class="meta"><strong>Applies to:</strong> WhatDate for Android (version 0.56.0 onwards) and iOS (iPhone)</p>
 <nav aria-label="Privacy policy sections">
 <a href="#common">Common</a>
@@ -111,7 +111,7 @@
 <p>With Friends, two kinds of information can travel.</p>
 <ul>
   <li><strong>Your WhatDates</strong> (and your profile): your friends see what you share with them. Sent online, they are end-to-end encrypted between the two phones. Our server can't read them.</li>
-  <li><strong>Friends connection data</strong> helps the phones find each other and deliver what you share. This includes random IDs, public keys and, if you choose one, your handle. Our server can see these details when you use Online Friends.</li>
+  <li><strong>Friends connection data</strong> helps the phones find each other and deliver what you share. This includes random IDs, public keys and, if you use Friends online, your handle. Our server can see these details when you use Online Friends.</li>
 </ul>
 </div>
 <h2 id="common">Common to Android and iOS</h2>
@@ -266,13 +266,13 @@
 <h2 id="friends">Online Friends on both platforms</h2>
 <h3>Can I add a friend without giving you my name or number?</h3>
 <p>Yes. You can use WhatDate without registering an email address, mobile number, password or real name. Online Friends uses a random ID for this installation of WhatDate. Our server uses it to recognise your app, route deliveries and limit misuse.</p>
-<p>You can invite a friend without choosing a handle. A handle such as <strong>@ravi</strong> lets someone who knows it look you up by that exact name. The relay can read the handle. It doesn't use your phone number or email address as your Friends ID. Changing or losing it doesn't end existing friendships or cancel linked WhatDates.</p>
+<p>You can invite a friend without choosing a handle. If you use Friends online and have set your name in your profile, WhatDate makes a handle from it, such as <strong>@ravi</strong> or <strong>@ravi21</strong>. You can change it in your profile. On Android, you can also release it there, and WhatDate won't make another. It doesn't make one while <strong>Offline only</strong> is on. A handle lets someone who knows it look you up by that exact name and ask to be your friend. The relay can read the handle. It doesn't use your phone number or email address as your Friends ID. Changing or losing it doesn't end existing friendships or cancel linked WhatDates.</p>
 <p>When you add a friend, the phones exchange public keys and signed details that let them recognise each other. A safety code helps you check that connection. It can't tell you who the person really is.</p>
 <p><strong>Treat an invitation like a personal message.</strong> Share it only with the person you mean to invite. Scanning a valid in-person code can add the friend straight away. If that code also contains an online invite and online sharing is enabled, the phones can use it to complete the friendship online.</p>
 <h3>What can the server see?</h3>
 <p>Our relay is the server that holds a delivery until the other phone picks it up. Your phone encrypts the WhatDate, its photos or your profile for your friend's phone before sending it. The relay can't read the title, notes, dates, tags, list items, photos or profile in that delivery. Neither your friends nor the relay receive your private encryption keys.</p>
-<p>The relay can see installation and delivery IDs, public keys, friendship and invite records, optional handles, when messages go through, their size and count, and whether they were acknowledged. It logs the type of operation, the IDs involved and the time. Like any server, it sees your IP address when you connect. The relay database doesn't store IP addresses.</p>
-<p>An online invite contains a secret used to accept it. The relay checks this secret and stores a one-way hash for verification. For a short invite link, the relay also keeps the public part of the link under a short code, including IDs, signed public keys and the expiry time. The secret isn't part of that short-code lookup.</p>
+<p>The relay can see installation and delivery IDs, public keys, friendship and invite records, handles, when messages go through, their size and count, and whether they were acknowledged. It logs the type of operation, the IDs involved and the time. Like any server, it sees your IP address when you connect. The relay database doesn't store IP addresses.</p>
+<p>An online invite contains a secret used to accept it. The relay checks this secret and stores a one-way hash for verification. For a short invite link, the relay also keeps the public part of the link under a short code, including IDs, signed public keys and the expiry time. The secret isn't part of that short-code lookup. When you share your birthday in an invite, your encrypted birthday can be kept with it under the same code. The key that opens it is only in the link, after the #, so the relay never receives it. The link's address can show your handle or first name. Our web server receives that name if someone opens the link in a browser, but doesn't keep it in its access logs.</p>
 <p>Once you've enabled online sharing and started a friendship or share, the app can check requests, finish deliveries, send changes and acknowledge receipt in the background. If you're without a connection, a share can wait on your phone and go later. Turning <strong>Offline only</strong> on pauses online delivery. It doesn't recall anything already sent.</p>
 <h3>What if I block or report someone?</h3>
 <p><strong>Blocking</strong> stops new requests and deliveries from that identity on your phone. When online, WhatDate also asks the relay to stop the routes it controls. Removing a friend ends that friendship. Neither action erases copies already received.</p>
@@ -284,7 +284,7 @@
 <thead><tr><th>Record</th><th>Normal retention</th></tr></thead>
 <tbody>
 <tr><td>Encrypted delivery</td><td>The contents are cleared when the receiving phone acknowledges delivery. An uncollected message expires within 24 hours of upload. A delivery record with IDs and times remains for 7 days after acknowledgement to prevent duplicates.</td></tr>
-<tr><td>Invite</td><td>An unused invite record is removed 7 days after it expires. The public part of a short link is removed on use or expiry, within 24 hours. A link for several people stops working within 24 hours. Its public part is removed when it expires, and its record 7 days later.</td></tr>
+<tr><td>Invite</td><td>An unused invite record is removed 7 days after it expires. The public part of a short link, and an encrypted birthday kept with it, are removed on use or expiry, within 24 hours. A link for several people stops working within 24 hours. Its public part is removed when it expires, and its record 7 days later.</td></tr>
 <tr><td>Handle</td><td>It lapses after 180 days without contact from the registered app. After release or lapse, the name is reserved for the original holder for 30 days.</td></tr>
 <tr><td>Friend requests</td><td>A lookup reference lasts 15 minutes. Request records expire within 30 days. A block and the record needed to manage it stay until you lift the block.</td></tr>
 <tr><td>Friendship</td><td>The relay keeps the routing details and public keys while you're friends. It removes the full routing record 30 days after the friendship ends. It keeps a one-way hash of each retired relationship and mailbox ID permanently to prevent reuse.</td></tr>
