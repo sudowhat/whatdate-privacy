@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — WhatDate</title>
-<meta name="whatdate-policy-sha256" content="7162a789932c56686b5aebbcb295e56f6fdef1edd848b6951df818456ba86507">
+<meta name="whatdate-policy-sha256" content="dfb016a4b3603129b543c319b277ecb924c48acd1d17889d603b10fe8f64ff2a">
 <meta name="description" content="What WhatDate keeps on your phone, what you can share and how to delete your data. Read the common policy and the details for Android and iPhone.">
 <style>
   :root {
@@ -272,7 +272,7 @@
 <h3>What can the server see?</h3>
 <p>Our relay is the server that holds a delivery until the other phone picks it up. Your phone encrypts the WhatDate, its photos or your profile for your friend's phone before sending it. The relay can't read the title, notes, dates, tags, list items, photos or profile in that delivery. Neither your friends nor the relay receive your private encryption keys.</p>
 <p>The relay can see installation and delivery IDs, public keys, friendship and invite records, handles, when messages go through, their size and count, and whether they were acknowledged. It logs the type of operation, the IDs involved and the time. Like any server, it sees your IP address when you connect. The relay database doesn't store IP addresses.</p>
-<p>An online invite contains a secret used to accept it. The relay checks this secret and stores a one-way hash for verification. For a short invite link, the relay also keeps the public part of the link under a short code, including IDs, signed public keys and the expiry time. The secret isn't part of that short-code lookup. When you share your birthday in an invite, your encrypted birthday can be kept with it under the same code. The key that opens it is only in the link, after the #, so the relay never receives it. The link's address can show your handle or first name. Our web server receives that name if someone opens the link in a browser, but doesn't keep it in its access logs.</p>
+<p>An online invite contains a secret used to accept it. The relay checks this secret and stores a one-way hash for verification. For a short invite link, the relay also keeps the public part of the link under a short code, including IDs, signed public keys and the expiry time. An encrypted envelope for the invite (including your encrypted birthday when you share it) can be kept with it under the same short code. The key that opens that envelope stays in the link and is not sent to the relay when WhatDate opens the link; if someone opens the link in a browser first, our web server serves the static invite page without keeping access logs or passing that key to the relay. Older birthday links can also show your handle or first name in the address, which the web server doesn't keep in its access logs.</p>
 <p>Once you've enabled online sharing and started a friendship or share, the app can check requests, finish deliveries, send changes and acknowledge receipt in the background. If you're without a connection, a share can wait on your phone and go later. Turning <strong>Offline only</strong> on pauses online delivery. It doesn't recall anything already sent.</p>
 <h3>What if I block or report someone?</h3>
 <p><strong>Blocking</strong> stops new requests and deliveries from that identity on your phone. When online, WhatDate also asks the relay to stop the routes it controls. Removing a friend ends that friendship. Neither action erases copies already received.</p>
